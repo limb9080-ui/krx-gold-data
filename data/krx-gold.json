@@ -1,18 +1,32 @@
 {
   "source": "https://api.stock.naver.com/marketindex/metals/M04020000/prices?page=1&pageSize=20",
-  "fetchedAt": "2026-12-02T01:48:52.767886+00:00",
+  "fetchedAt": "2026-12-03T02:06:36.261721+00:00",
   "proxyStatus": 200,
   "data": [
     {
+      "localTradedAt": "2026-12-03T00:00:00+09:00",
+      "closePrice": "155,900",
+      "fluctuationsType": {
+        "code": "2",
+        "text": "상승",
+        "name": "RISING"
+      },
+      "fluctuations": "2,300",
+      "fluctuationsRatio": "1.50",
+      "openPrice": "0",
+      "highPrice": "0",
+      "lowPrice": "0"
+    },
+    {
       "localTradedAt": "2026-12-02T00:00:00+09:00",
-      "closePrice": "153,440",
+      "closePrice": "153,600",
       "fluctuationsType": {
         "code": "5",
         "text": "하락",
         "name": "FALLING"
       },
-      "fluctuations": "-1,620",
-      "fluctuationsRatio": "-1.04",
+      "fluctuations": "-1,460",
+      "fluctuationsRatio": "-0.94",
       "openPrice": "0",
       "highPrice": "0",
       "lowPrice": "0"
@@ -265,20 +279,6 @@
       },
       "fluctuations": "-1,770",
       "fluctuationsRatio": "-0.99",
-      "openPrice": "0",
-      "highPrice": "0",
-      "lowPrice": "0"
-    },
-    {
-      "localTradedAt": "2026-11-05T00:00:00+09:00",
-      "closePrice": "178,460",
-      "fluctuationsType": {
-        "code": "2",
-        "text": "상승",
-        "name": "RISING"
-      },
-      "fluctuations": "4,590",
-      "fluctuationsRatio": "2.64",
       "openPrice": "0",
       "highPrice": "0",
       "lowPrice": "0"
