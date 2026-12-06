@@ -1,6 +1,6 @@
 {
   "source": "https://api.stock.naver.com/marketindex/metals/M04020000/prices?page=1&pageSize=20",
-  "fetchedAt": "2026-12-05T01:09:45.200520+00:00",
+  "fetchedAt": "2026-12-06T00:57:11.244156+00:00",
   "proxyStatus": 200,
   "data": [
     {
