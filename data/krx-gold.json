@@ -1,18 +1,18 @@
 {
   "source": "https://api.stock.naver.com/marketindex/metals/M04020000/prices?page=1&pageSize=20",
-  "fetchedAt": "2026-12-18T00:45:36.371040+00:00",
+  "fetchedAt": "2026-12-19T00:46:01.753037+00:00",
   "proxyStatus": 200,
   "data": [
     {
       "localTradedAt": "2026-12-18T00:00:00+09:00",
-      "closePrice": "159,550",
+      "closePrice": "159,270",
       "fluctuationsType": {
         "code": "5",
         "text": "하락",
         "name": "FALLING"
       },
-      "fluctuations": "-450",
-      "fluctuationsRatio": "-0.28",
+      "fluctuations": "-730",
+      "fluctuationsRatio": "-0.46",
       "openPrice": "0",
       "highPrice": "0",
       "lowPrice": "0"
