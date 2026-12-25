@@ -1,18 +1,18 @@
 {
   "source": "https://api.stock.naver.com/marketindex/metals/M04020000/prices?page=1&pageSize=20",
-  "fetchedAt": "2026-12-24T05:26:31.829830+00:00",
+  "fetchedAt": "2026-12-25T05:10:02.369903+00:00",
   "proxyStatus": 200,
   "data": [
     {
       "localTradedAt": "2026-12-24T00:00:00+09:00",
-      "closePrice": "157,260",
+      "closePrice": "157,540",
       "fluctuationsType": {
         "code": "2",
         "text": "상승",
         "name": "RISING"
       },
-      "fluctuations": "1,510",
-      "fluctuationsRatio": "0.97",
+      "fluctuations": "1,790",
+      "fluctuationsRatio": "1.15",
       "openPrice": "0",
       "highPrice": "0",
       "lowPrice": "0"
